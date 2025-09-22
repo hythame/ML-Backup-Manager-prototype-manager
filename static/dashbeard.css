@@ -1,0 +1,188 @@
+/* Reset some default margins */
+body, h1, h2, h3, p, table {
+  margin: 0;
+  padding: 0;
+}
+
+/* General body style */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #e6eaee;
+  color: #333;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Welcome header */
+#welcome_par {
+  text-align: center;
+  margin-bottom: 30px;
+}
+#welcome_par h1 {
+  font-size: 2em;
+  color: #ad6a06;
+  margin-bottom: 10px;
+}
+#welcome_par h2 {
+  font-size: 1.2em;
+  font-weight: normal;
+  color: #555;
+  margin-bottom: 15px;
+}
+#welcome_par p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 20px 0;
+  background: #e6eaee;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+#addjob{
+  position: absolute;
+  margin-top: 1pc;
+  width: 80%;
+  
+
+}
+
+table th, table td {
+  padding: 12px 15px;
+  border: 1px solid #8e9796;
+  text-align: left;
+}
+
+table th {
+  background: #ad6a06;
+  color: #e6eaee;
+  font-weight: 600;
+}
+
+table tr:nth-child(even) {
+  background: #e6eaee;
+}
+
+table tr:hover {
+  background: #a1a8af;
+}
+
+/* Job/agent sections */
+#agent-table, #job-table, #job_att {
+  margin-top: 0px;
+}
+
+/* Forms */
+#add_agent {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#lables, #inputs {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 10px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #444;
+}
+
+input[type="text"], input[type="password"], select {
+  
+  width: 100px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #c97a05;
+  box-shadow: 0 0 4px #945b05;
+}
+
+/* Buttons */
+button {
+  display: inline-block;
+  padding: 10px 16px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background: #8d5605;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #58390a;
+}
+#extend,#del,#control{
+  border-radius: 20px;
+
+  font-size: 14px;
+}
+/* Special button colors */
+button#del, #new_usered {
+  background: #ad6a06;
+}
+button#del:hover, #new_usered:hover {
+  background: #ad6a06;
+}
+button#run {
+  background: #ad6a06;
+}
+button#run:hover {
+  background: #ad6a06;
+}
+button#ena {
+  background: #ad6a06;
+}
+button#ena:hover {
+  background: #ad6a06;
+}
+button#dess {
+  background: #ad6a06;
+}
+button#dess:hover {
+  background: #945b05;
+}
+
+/* Message box */
+#message,#notif {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 6px;
+  background: #f1f3f5;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  text-align: center;
+  transition: background 0.3s;
+}
+#message:hover {
+  background: #e9ecef;
+}
+
+/* Hide vanish sections by default */
+.vanish {
+  display: none;
+}
+#newjobform{
+  background-color: #fff;
+  position: static;
+  margin-top: 2pc;
+  width: 100%;
+}

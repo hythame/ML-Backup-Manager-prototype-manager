@@ -1,0 +1,22 @@
+{
+  "agents" : [ {
+    "agent_address" : "192.168.197.139",
+    "job" : [ {
+      "job_name" : "addthis!",
+      "job_action" : "copy",
+      "source_path" : "/home/tested/test",
+      "dest_path" : "/home/tested/rest",
+      "trigger" : "at/12:00",
+      "user" : "yousouf1"
+    }, {
+      "job_name" : "addjob",
+      "job_action" : "send",
+      "source_path" : "/home/tested/test",
+      "dest_path" : "192.168.197.1",
+      "trigger" : "at/00:00",
+      "user" : "rested"
+    } ],
+    "agent_id" : 1,
+    "agent_user" : "tester"
+  } ]
+}

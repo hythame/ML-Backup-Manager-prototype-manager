@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashbeard.css">
+    <title>Dashbord</title>
+</head>
+
+<body>
+    <div id="welcome_par">
+    <h1>Welcom to b-PNM manager!</h1>
+    <h2>The manager of your backup manager b-PNM</h2>
+    <div id="agent-table">
+        <table id="agents">
+            <tr><th>address</th><th>user</th><th>extand</th></tr>
+        </table>
+    </div>
+    <div id="job-table">
+        <table id="jobs">
+            
+        </table>
+    </div>
+    <div id='newjobform'></div>
+    <div id="job_att" class="vanish">
+        
+    </div>
+        
+        <div id="add_agent">
+            <div id="lables">
+        <label for="username" >username for agent</label><br>
+        
+        <label for="password" >password </label><br>
+        
+        <label for="address_agent" >address of your agent</label><br>
+            </div>
+            
+            <div id="inputs">
+                <input type="text" id="username" required ><br>
+                <input type="password" id="password" required><br>
+                <input type="text" id="address_agent" required><br>
+            </div>
+            <button id="get_list" type="button" onclick="connect()" >get Job list</button><br>
+            <div id="hide">
+                    <button onclick="showuseradder()">add user</button>
+                </div>
+            <div id="new_user">
+                
+        <label for="user_name">user name</label>
+        <input type="text" name="user_name" id="user_name"><br>
+        <label for="pass_wd">password</label>
+        <input type="password" name="pass_wd" id="pass_wd"><br>
+        <button type="button" id="new_usered" onclick="newuser()">add new samba user!</button>
+    </div>
+            <p id="message"></p>
+            <p id="notif"></p>
+    </div>
+
+    
+   
+    <script src="dashbeard.js"></script>
+</body>
+</html>

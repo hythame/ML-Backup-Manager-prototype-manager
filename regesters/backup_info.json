@@ -1,0 +1,199 @@
+{
+  "backups" : [ {
+    "adress" : "test1",
+    "jobname" : "192.168.197.135",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.135",
+    "jobname" : "test1",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.135",
+    "jobname" : "test1",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.135",
+    "jobname" : "test1",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.135",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test1",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test1",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test1",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test12",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test12",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test12",
+    "time" : "2025-11-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test12",
+    "time" : "2025-12-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D", "rest-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.139",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.139",
+    "jobname" : "opera",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.139",
+    "jobname" : "opera",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : null
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "dodthis",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/dodthis_2025-9-8_10-30.zip"
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "addthis",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/yousouf1!!/addthis_2025-9-8_10-30.zip"
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/test2_2025-9-8_10-30.zip"
+  }, {
+    "adress" : "192.168.197.1",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/test2_2025-9-8_10-30.zip"
+  }, {
+    "adress" : "192.168.197.139",
+    "jobname" : "test2",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/test2_2025-9-8_10-30.zip"
+  }, {
+    "adress" : "192.168.197.139",
+    "jobname" : "addjob",
+    "time" : "2025-9-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/rested/addjob_2025-9-8_10-30.zip"
+  }, {
+    "adress" : "192.168.197.139",
+    "jobname" : "addjob",
+    "time" : "2025-10-8_10-30",
+    "size" : 1024,
+    "contant" : [ "test.txt-:F", "home-:D" ],
+    "path" : "/home/haytham/Desktop/internal/rested/addjob_2025-10-8_10-30.zip"
+  } ]
+}

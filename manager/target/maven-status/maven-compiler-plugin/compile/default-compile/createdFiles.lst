@@ -1,0 +1,11 @@
+com/bpnm/manager/User.class
+com/bpnm/UI/UserInterface$Dashboard.class
+com/bpnm/manager/Main.class
+com/bpnm/manager/Config.class
+com/bpnm/UI/UserInterface$Jobhandler.class
+com/bpnm/manager/JobManager.class
+com/bpnm/manager/Terminal.class
+com/bpnm/manager/Autoconfig.class
+com/bpnm/UI/UserInterface$AgentsHandle.class
+com/bpnm/UI/UserInterface.class
+com/bpnm/manager/Agent.class
